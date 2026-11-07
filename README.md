@@ -33,7 +33,9 @@ Built for **Flip the Switch Hackathon — WeMakeDevs × DevTools Academy × Swit
 | `docs/screenshots/analytics.png` | Analytics with MTTR charts, severity split, agent productivity |
 | `docs/screenshots/demo-flow.png` | End-to-end demo flow visualization |
 
-**Demo video:** Add Loom/YouTube link here → _(Link daalo)_
+**Demo video:** [▶️ Watch OpsPilot on YouTube](https://youtu.be/f4woXmYxLoI)
+
+[![OpsPilot demo video](https://img.youtube.com/vi/f4woXmYxLoI/hqdefault.jpg)](https://youtu.be/f4woXmYxLoI)
 
 ---
 
